@@ -8,5 +8,3 @@ I added borders to stuff that was similar colour to the background to add contra
 
 
 
-
-Hey brad make sure you check out your line 101 on one of your pages
